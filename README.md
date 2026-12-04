@@ -6,6 +6,8 @@ A responsive employee management page for an HR company. It loads employee
 data from an external API and lets users search and filter the directory.
 Designed in Figma and built with HTML, CSS and JavaScript.
 
+<img width="1728" height="877" alt="Employees" src="https://github.com/user-attachments/assets/54d1c80b-5e77-41c8-a3c6-dfef4046aad6" />
+
 ## Features
 
 - Employee directory loaded from an external API
